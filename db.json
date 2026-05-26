@@ -1,0 +1,15 @@
+{
+  "user": [
+    {
+      "name": "shifin",
+      "mail": "123@gmial",
+      "id": "8LwUnEVXNKI"
+    },
+    {
+      "name": "hfjref",
+      "mail": "ern vwrn",
+      "id": "qInF7zyq1YI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
